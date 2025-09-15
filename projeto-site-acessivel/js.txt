@@ -1,0 +1,24 @@
+document.addEventListener('DOMContentLoaded', () => {
+    const body = document.body;
+    const increaseFontBtn = document.getElementById('increase-font');
+    const decreaseFontBtn = document.getElementById('decrease-font');
+    const highContrastBtn = document.getElementById('high-contrast');
+
+    let currentFontSize = 16; // Tamanho de fonte padrão
+
+    increaseFontBtn.addEventListener('click', () => {
+        currentFontSize += 2;
+        body.style.fontSize = `${currentFontSize}px`;
+    });
+
+    decreaseFontBtn.addEventListener('click', () => {
+        if (currentFontSize > 10) {
+            currentFontSize -= 2;
+            body.style.fontSize = `${currentFontSize}px`;
+        }
+    });
+
+    highContrastBtn.addEventListener('click', () => {
+        body.classList.toggle('high-contrast');
+    });
+});

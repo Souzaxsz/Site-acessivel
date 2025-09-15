@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AcessiSite - Template de Site Acessível</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#conteudo-principal" class="pular-link">Pular para o conteúdo principal</a>
+        <nav class="nav" aria-label="Navegação Principal">
+            <div class="acessibilidade">
+                <button id="fonte-maior" aria-label="Aumentar tamanho da fonte">A+</button>
+                <button id="fonte-menor" aria-label="Diminuir tamanho da fonte">A-</button>
+                <button id="alto-contraste" aria-label="Ativar alto contraste">Contraste</button>
+            </div>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Serviços</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo-principal">
+        <h1>Bem-vindo ao nosso site acessível</h1>
+        <p>Este template foi criado para demonstrar a importância da acessibilidade digital e fornecer uma base sólida para projetos web inclusivos.</p>
+        <img src="assets/img/logo.png" alt="Logotipo do AcessiSite - Duas pessoas de mãos dadas em um ícone de acessibilidade." class="imagem-principal">
+
+        <section>
+            <h2>Funcionalidades de Acessibilidade</h2>
+            <ul>
+                <li>**Navegação por teclado:** todos os elementos interativos podem ser acessados usando a tecla Tab.</li>
+                <li>**Descrição de imagens:** todas as imagens possuem o atributo `alt` com descrições detalhadas.</li>
+                <li>**Ajuste de fonte:** botões para aumentar e diminuir o tamanho do texto.</li>
+                <li>**Modo de alto contraste:** opção para facilitar a leitura para pessoas com baixa visão.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 AcessiSite. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

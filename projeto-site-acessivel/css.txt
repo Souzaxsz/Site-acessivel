@@ -1,0 +1,42 @@
+/* Estilos gerais */
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* Link para pular conteúdo */
+.pular-link {
+    position: absolute;
+    left: -9999px;
+}
+.pular-link:focus {
+    left: 0;
+}
+
+/* Foco visível nos elementos interativos */
+button:focus, a:focus {
+    outline: 3px solid #0056b3;
+    outline-offset: 2px;
+}
+
+/* Botões de acessibilidade */
+.acessibilidade button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+/* Classe para alto contraste */
+.alto-contraste {
+    background-color: #000 !important;
+    color: #fff !important;
+}
+.alto-contraste .nav a,
+.alto-contraste .acessibilidade button {
+    color: #000;
+    background-color: #fff;
+}
